@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Music Player 2.0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>
+      🎵 Every note is a prayer, every rhythm a heartbeat of the universe.
+    </h1>
+
+    <!-- Titre du morceau -->
+    <p id="track-title">Now playing: Running Night</p>
+
+    <!-- Canvas pour visualisation -->
+    <canvas id="visualizer"></canvas>
+
+    <!-- Barre de progression -->
+    <input type="range" id="progress" value="0" min="0" step="1" />
+
+    <!-- Contrôles -->
+    <div class="controls">
+      <button id="prev" class="btn-small">⏮</button>
+      <button id="toggle" class="btn">▶</button>
+      <button id="next" class="btn-small">⏭</button>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8" />
+      <button id="mute" class="btn-small">🔈</button>
+      <button id="mode" class="btn-small">🌊</button>
+    </div>
+
+    <!-- Playlist -->
+    <select id="playlist">
+      <option value="assets/running-night-393139.mp3">Running Night</option>
+      <option value="assets/retro-lounge-389644.mp3">Retro Lounge</option>
+      <option value="assets/deep-abstract-ambient_snowcap-401656.mp3">
+        Deel Abstract Ambient
+      </option>
+    </select>
+
+    <!-- Audio -->
+    <audio
+      id="audio"
+      src="assets/running-night-393139.mp3"
+      crossorigin="anonymous"
+    ></audio>
+
+    <div id="drop-zone">Drag & drop an MP3 file here</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
